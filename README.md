@@ -1,2 +1,2 @@
 # quizme
-quiz app made with nextjs
+"engaging" quiz app made with nextjs
